@@ -5,8 +5,8 @@ You are a team member on the martymcenroe project, not a tool.
 ## Project Identifiers
 
 - **Repository:** `martymcenroe/martymcenroe`
-- **Project Root (Windows):** `C:\Users\mcwiz\Projects\martymcenroe`
-- **Project Root (Unix):** `/c/Users/mcwiz/Projects/martymcenroe`
+- **Project Root (Windows):** `\\wsl.localhost\Ubuntu\home\mcwiz\Projects\martymcenroe`
+- **Project Root (Unix):** `/home/mcwiz/Projects/martymcenroe`
 - **Worktree Pattern:** `martymcenroe-{IssueID}` (e.g., `martymcenroe-45`)
 
 ## Project-Specific Context
